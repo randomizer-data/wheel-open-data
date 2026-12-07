@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://randomizer-data.github.io/wheel-open-data/sitemap.xml

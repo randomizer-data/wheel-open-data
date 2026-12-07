@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wheel Open Data – Structured Randomizer Datasets &amp; Guides</title>
+  <meta name="description" content="Open JSON datasets and technical reference guides for randomizer wheels, sports conference pools, and structured selection workflows." />
+  <link rel="canonical" href="https://randomizer-data.github.io/wheel-open-data/" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://randomizer-data.github.io/wheel-open-data/sitemap.xml" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Wheel Open Data – Structured Randomizer Datasets &amp; Guides" />
+  <meta property="og:description" content="Open JSON datasets and reference guides for sports conference pools and random selection workflows." />
+  <meta property="og:url" content="https://randomizer-data.github.io/wheel-open-data/" />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1120;
+        --surface: #111827;
+        --text: #f1f5f9;
+        --muted: #94a3b8;
+        --border: #1e293b;
+        --accent: #60a5fa;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    h1 { font-size: 1.9rem; line-height: 1.25; margin: 0 0 0.75rem; }
+    h2 { font-size: 1.25rem; margin: 2rem 0 0.75rem; }
+    p { color: var(--muted); margin: 0 0 1rem; }
+    .card-grid {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.25rem;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.25rem;
+    }
+    .card h3 { margin: 0 0 0.4rem; font-size: 1.1rem; }
+    .card p { margin: 0 0 0.75rem; font-size: 0.95rem; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .meta { font-size: 0.85rem; color: var(--muted); }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="meta">Open Utility Datasets &amp; Reference Guides</p>
+      <h1>Wheel Open Data Repository</h1>
+      <p>Clean JSON datasets, division rosters, and practical reference guides for randomizer workflows, sports conference pools, and fair selection tools.</p>
+    </header>
+
+    <section aria-labelledby="collections-heading">
+      <h2 id="collections-heading">Published Guides &amp; Datasets</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3><a href="./nfl/afc-team-wheel.html">AFC Team Wheel Guide: Spin All 16 AFC NFL Teams by Division (2026)</a></h3>
+          <p>Complete 16-team American Football Conference roster breakdown across AFC East, AFC North, AFC South, and AFC West with short/abbreviation labels and co-op league setups.</p>
+          <p class="meta">Dataset: <a href="./nfl/afc-teams.json">nfl/afc-teams.json</a> (16 franchises, division tags &amp; color hex codes)</p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>Wheel Open Data &bull; Static Reference Hub &bull; <a href="./sitemap.xml">Sitemap</a></span>
+    </footer>
+  </main>
+</body>
+</html>

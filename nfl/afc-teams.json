@@ -1,0 +1,24 @@
+{
+  "dataset": "AFC NFL Franchises (4 Divisions, 16 Teams)",
+  "updated": "2026-12-07",
+  "source": "https://www.nfl.com/teams/",
+  "totalTeams": 16,
+  "teams": [
+    { "id": "BUF", "full": "Buffalo Bills", "short": "BUF Bills", "abbr": "BUF", "conference": "AFC", "division": "AFC East", "primaryColor": "#00338D", "secondaryColor": "#C60C30" },
+    { "id": "MIA", "full": "Miami Dolphins", "short": "MIA Dolphins", "abbr": "MIA", "conference": "AFC", "division": "AFC East", "primaryColor": "#008E97", "secondaryColor": "#FC4C02" },
+    { "id": "NE", "full": "New England Patriots", "short": "NE Patriots", "abbr": "NE", "conference": "AFC", "division": "AFC East", "primaryColor": "#002244", "secondaryColor": "#C60C30" },
+    { "id": "NYJ", "full": "New York Jets", "short": "NY Jets", "abbr": "NYJ", "conference": "AFC", "division": "AFC East", "primaryColor": "#125740", "secondaryColor": "#FFFFFF" },
+    { "id": "BAL", "full": "Baltimore Ravens", "short": "BAL Ravens", "abbr": "BAL", "conference": "AFC", "division": "AFC North", "primaryColor": "#241773", "secondaryColor": "#9E7C0C" },
+    { "id": "CIN", "full": "Cincinnati Bengals", "short": "CIN Bengals", "abbr": "CIN", "conference": "AFC", "division": "AFC North", "primaryColor": "#FB4F14", "secondaryColor": "#000000" },
+    { "id": "CLE", "full": "Cleveland Browns", "short": "CLE Browns", "abbr": "CLE", "conference": "AFC", "division": "AFC North", "primaryColor": "#311D00", "secondaryColor": "#FF3C00" },
+    { "id": "PIT", "full": "Pittsburgh Steelers", "short": "PIT Steelers", "abbr": "PIT", "conference": "AFC", "division": "AFC North", "primaryColor": "#101820", "secondaryColor": "#FFB612" },
+    { "id": "HOU", "full": "Houston Texans", "short": "HOU Texans", "abbr": "HOU", "conference": "AFC", "division": "AFC South", "primaryColor": "#03202F", "secondaryColor": "#A71930" },
+    { "id": "IND", "full": "Indianapolis Colts", "short": "IND Colts", "abbr": "IND", "conference": "AFC", "division": "AFC South", "primaryColor": "#002C5F", "secondaryColor": "#A2AAAD" },
+    { "id": "JAX", "full": "Jacksonville Jaguars", "short": "JAX Jaguars", "abbr": "JAX", "conference": "AFC", "division": "AFC South", "primaryColor": "#006778", "secondaryColor": "#D7A22A" },
+    { "id": "TEN", "full": "Tennessee Titans", "short": "TEN Titans", "abbr": "TEN", "conference": "AFC", "division": "AFC South", "primaryColor": "#0C2340", "secondaryColor": "#4B92DB" },
+    { "id": "DEN", "full": "Denver Broncos", "short": "DEN Broncos", "abbr": "DEN", "conference": "AFC", "division": "AFC West", "primaryColor": "#FB4F14", "secondaryColor": "#002244" },
+    { "id": "KC", "full": "Kansas City Chiefs", "short": "KC Chiefs", "abbr": "KC", "conference": "AFC", "division": "AFC West", "primaryColor": "#E31837", "secondaryColor": "#FFB81C" },
+    { "id": "LV", "full": "Las Vegas Raiders", "short": "LV Raiders", "abbr": "LV", "conference": "AFC", "division": "AFC West", "primaryColor": "#101820", "secondaryColor": "#A5ACAF" },
+    { "id": "LAC", "full": "Los Angeles Chargers", "short": "LA Chargers", "abbr": "LAC", "conference": "AFC", "division": "AFC West", "primaryColor": "#0080C6", "secondaryColor": "#FFC20E" }
+  ]
+}
